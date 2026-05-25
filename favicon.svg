@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="ZR1X Finder icon">
+  <rect width="64" height="64" rx="12" fill="#090909"/>
+  <path d="M10 17h32L22 47h22" fill="none" stroke="#fffdf8" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M45 17l9 13 9-13M45 47l9-13 9 13" fill="none" stroke="#d71920" stroke-width="6" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,11 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/",
+      "destination": "/corvette-zr1x-for-sale",
+      "permanent": false
+    }
+  ]
+}
